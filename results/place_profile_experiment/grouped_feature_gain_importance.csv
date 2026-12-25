@@ -1,0 +1,7 @@
+arm,feature_group,gain
+A_baseline,baseline,3926162330.3217163
+B_site_means,baseline,1712021485.5569763
+B_site_means,site_mean,2406471590.4371033
+C_site_means_std,baseline,1567731733.6061096
+C_site_means_std,site_mean,1677902432.9808044
+C_site_means_std,site_std,887919575.5420532
