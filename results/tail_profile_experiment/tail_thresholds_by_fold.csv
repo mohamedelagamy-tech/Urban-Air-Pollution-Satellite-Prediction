@@ -1,0 +1,11 @@
+model,fold,train_threshold,n_tail_train,n_gated
+tail_expert_gate_q90,1,137.0,2497,192
+tail_expert_gate_q90,2,127.0,2495,396
+tail_expert_gate_q90,3,132.0,2456,243
+tail_expert_gate_q90,4,124.0,2454,671
+tail_expert_gate_q90,5,139.0,2463,99
+tail_expert_gate_q95,1,160.0,1230,82
+tail_expert_gate_q95,2,156.0,1243,143
+tail_expert_gate_q95,3,158.0,1293,64
+tail_expert_gate_q95,4,154.0,1257,247
+tail_expert_gate_q95,5,160.0,1246,41
