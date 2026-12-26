@@ -1,0 +1,6 @@
+step,rmse
+equal blend of 4 champions (111 features),29.6472
+"blend smoothed (window 3, alpha 0.75)",29.5634
+lgbm C_profiles,28.9877
+lgbm E_neighbors,28.8715
+lgbm F_neighborsPlaceModel,28.5983
