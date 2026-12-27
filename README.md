@@ -1,4 +1,4 @@
-# Urban Air Pollution Satellite Prediction
+# Urban Air Pollution Satellite Prediction using regression 
 
 Predicting daily PM2.5 concentrations from weather observations and Sentinel-5P satellite measurements, including at locations without ground-based air-quality sensors.
 
